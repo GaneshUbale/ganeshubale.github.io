@@ -123,44 +123,69 @@ const RESUME_DATA = {
     ],
 
     skills: [
-        {
-            category: "iOS & iPadOS Development",
-            icon: "fa-solid fa-mobile-screen-button",
-            items: [
-                { name: "Swift & SwiftUI", level: 98 },
-                { name: "Objective-C & Cocoa Touch", level: 92 },
-                { name: "Combine & Reactive Programming", level: 92 },
-                { name: "UIKit, Storyboards & Auto-layout", level: 95 },
-                { name: "Mobile SDK Development", level: 95 },
-                { name: "Core Data, Realm & SQLite", level: 92 }
-            ]
-        },
-        {
-            category: "Architecture & Enterprise Protocols",
-            icon: "fa-solid fa-layer-group",
-            items: [
-                { name: "MVVM & Clean Architecture", level: 95 },
-                { name: "SOLID Principles & Design Patterns", level: 95 },
-                { name: "RESTful APIs & GraphQL", level: 90 },
-                { name: "BLE (Bluetooth Low Energy) & IoT", level: 80 },
-                { name: "MDM Migration (JAMF / MobileIron)", level: 85 },
-                { name: "APNS & Firebase Push Notifications", level: 92 }
-            ]
-        },
-        {
-            category: "AI & Developer Automation",
-            icon: "fa-solid fa-robot",
-            items: [
-                { name: "MCP (Model Context Protocol)", level: 95 },
-                { name: "Claude Code & GitHub Copilot", level: 95 },
-                { name: "GitLab CLI & Jira API Automation", level: 90 },
-                { name: "AI Prompt Engineering", level: 92 },    
-                { name: "Generative AI & Agentic AI (Python)", level: 20 },
-                { name: "Git, SPM, CocoaPods & Xcode", level: 95 }
-            ]
-        }
-    ],
-
+    {
+        category: "iOS & iPadOS Development",
+        icon: "fa-solid fa-mobile-screen-button",
+        items: [
+            { name: "Swift & SwiftUI", level: 98 },
+            { name: "Swift Concurrency (async/await, actors)", level: 95 },
+            { name: "UIKit, Auto Layout & Core Animation", level: 95 },
+            { name: "Objective-C & Cocoa Touch", level: 90 },
+            { name: "Combine & Reactive Programming", level: 92 },
+            { name: "Core Location, MapKit & IMDF", level: 90 },
+            { name: "SwiftData, Core Data, Realm & CloudKit", level: 92 }
+        ]
+    },
+    {
+        category: "Architecture, Networking & Security",
+        icon: "fa-solid fa-layer-group",
+        items: [
+            { name: "MVVM, Clean Architecture & SOLID", level: 95 },
+            { name: "Modular Design, SPM & Mobile SDKs", level: 95 },
+            { name: "Dependency Injection (Swinject)", level: 92 },
+            { name: "GraphQL, REST, gRPC & Protocol Buffers", level: 92 },
+            { name: "SSL Pinning & Platform Security", level: 88 },
+            { name: "BLE (Bluetooth Low Energy) & Geofencing", level: 85 },
+            { name: "MDM Migration (JAMF Pro / MobileIron)", level: 85 }
+        ]
+    },
+    {
+        category: "Testing, Quality & Accessibility",
+        icon: "fa-solid fa-vial-circle-check",
+        items: [
+            { name: "XCTest, Swift Testing (@Test) & XCUITest", level: 92 },
+            { name: "A/B Testing & Feature Flags", level: 92 },
+            { name: "VoiceOver & Dynamic Type", level: 90 },
+            { name: "Accessibility Identifiers (Appium QA)", level: 90 },
+            { name: "Localization & Internationalization", level: 90 },
+            { name: "SwiftLint & Code Reviews", level: 95 }
+        ]
+    },
+    {
+        category: "CI/CD, Analytics & Release Tools",
+        icon: "fa-solid fa-rocket",
+        items: [
+            { name: "Fastlane, GitHub Actions & Jenkins", level: 88 },
+            { name: "Xcode, TestFlight & App Store Connect", level: 95 },
+            { name: "Code Signing & Provisioning", level: 92 },
+            { name: "Adobe Analytics & Firebase Analytics", level: 90 },
+            { name: "Crashlytics, APNS & Airship", level: 92 },
+            { name: "Git (GitHub, GitLab, Bitbucket) & Jira", level: 95 }
+        ]
+    },
+    {
+        category: "AI-Assisted Engineering & Automation",
+        icon: "fa-solid fa-robot",
+        items: [
+            { name: "MCP (Model Context Protocol)", level: 95 },
+            { name: "Claude Code, GitHub Copilot & CLINE", level: 95 },
+            { name: "Agentic Workflows & Spec-Driven Dev", level: 92 },
+            { name: "Context Engineering (CLAUDE.md / Rules)", level: 92 },
+            { name: "GitLab CLI & Jira API Automation", level: 90 },
+            { name: "AI Prompt Engineering", level: 92 }
+        ]
+    }
+],
     projects: [
         {
             title: "Health and Wellness focused app for pets",
@@ -304,7 +329,7 @@ const RESUME_DATA = {
     education: [
         {
             degree: "Master of Computer Applications (MCA)",
-            institution: "Sinhgad College of Engineering, Solapur",
+            institution: "Sinhgad School of Computer Studies, Solapur",
             period: "July 2010 - August 2013",
             grade: "First Class",
             description: "Specialized in Computer Applications, Mobile Computing, Software Architecture, and Database Systems."
