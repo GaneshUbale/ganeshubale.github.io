@@ -301,6 +301,24 @@ const RESUME_DATA = {
 
     pocsBlogs: [
         {
+            title: "Swift Concurrency Playground",
+            category: "learning",
+            type: "Learning",
+            icon: "fa-brands fa-swift",
+            description: "An interactive, step-by-step Xcode Playground with 21 hands-on lessons covering async/await, structured & unstructured concurrency, task groups, bounded concurrency, cancellation, priorities, Actors, Sendable, AsyncStream, and SwiftUI integration.",
+            url: "https://github.com/GaneshUbale/Swift-Concurrency-playground",
+            tags: ["Swift", "Swift Concurrency", "async/await", "Actors", "Task Groups", "Xcode Playground"]
+        },
+        {
+            title: "RouteGuide Swift gRPC POC",
+            category: "poc",
+            type: "POC",
+            icon: "fa-solid fa-route",
+            description: "A proof-of-concept Swift Package implementing the RouteGuide gRPC service, demonstrating Protocol Buffers, route recording logic, and client-server communication in 100% Swift.",
+            url: "https://github.com/GaneshUbale/RouteGuide-Swift-gRPC",
+            tags: ["Swift", "gRPC", "Protocol Buffers", "SPM", "Networking", "POC"]
+        },
+        {
             title: "Google Antigravity Vibe Coding Portfolio POC",
             category: "poc",
             type: "POC",
